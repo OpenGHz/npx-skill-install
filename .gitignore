@@ -1,0 +1,21 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+
+# Logs and temp
+*.log
+tmp/
+*.tmp
+
+# Node (npx skills cache lives outside the repo, but just in case)
+node_modules/
+
+# Backups created by setup-symlinks.sh (should never be committed)
+*.backup-*
+
+# Skill creator workspaces (generated during eval/iteration)
+*-workspace/

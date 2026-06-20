@@ -1,0 +1,14 @@
+# Normalize line endings to LF
+* text=auto eol=lf
+
+# Shell scripts are always LF
+*.sh text eol=lf
+
+# Markdown
+*.md text
+
+# Treat common binaries as binary
+*.png binary
+*.jpg binary
+*.gif binary
+*.zip binary
